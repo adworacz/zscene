@@ -1,5 +1,5 @@
 [build-system]
-requires = ["hatchling", "packaging", "ziglang==0.16.0"]
+requires = ["hatchling", "packaging", "ziglang==0.17.1", "pypi-attestations"]
 build-backend = "hatchling.build"
 
 [project]
@@ -13,7 +13,7 @@ dynamic = ["version"]
 
 # Development dependencies to assist with script development and linting
 [dependency-groups]
-dev = ["hatchling", "packaging", "ziglang==0.16.0", "ruff", "mypy"]
+dev = ["hatchling", "packaging", "ziglang==0.17.1", "ruff", "mypy"]
 
 [tool.hatch.version]
 source = "regex"

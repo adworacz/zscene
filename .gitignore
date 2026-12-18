@@ -6,3 +6,4 @@ zig-pkg/
 build/
 dist/
 .mise/
+__pycache__/

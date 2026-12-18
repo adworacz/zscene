@@ -42,7 +42,7 @@ pub fn build(b: *std.Build) !void {
         // or locking constructs.
         .single_threaded = true,
 
-        .strip = optimize == .ReleaseFast,
+        .strip = optimize == .fast,
 
         // Necessary to use the C memory allocator.
         .link_libc = true,

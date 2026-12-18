@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.6
+* Upgrade to Zig 0.17.1
+
 ## 0.5
 * Upgrade to Zig 0.16.0
 * Make packages available on PyPi, supporting `pip install vapoursynth-zscene`

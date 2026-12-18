@@ -6,7 +6,7 @@ rm -rf zig-out build
 mkdir build
 
 # Build all platforms in parallel
-zig build release -Doptimize=ReleaseFast
+zig build release -Doptimize=fast
 
 # Windows
 zip -9 -j build/zscene-x86_64-windows.zip zig-out/x86_64-windows-haswell/zscene.dll
@@ -32,6 +32,8 @@ sha256sum *zscene* > zscene_checksums.sha256
 popd
 
 # Build all of the wheels in parallel
+rm -rf dist
+
 ZSTARGET=aarch64-linux-gnu python -m build &
 ZSTARGET=aarch64-linux-musl python -m build &
 ZSTARGET=x86_64-linux-gnu python -m build &
